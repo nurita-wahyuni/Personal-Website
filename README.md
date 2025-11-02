@@ -1,36 +1,155 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# ✨ Personal Website - Nurita ✨
 
-First, run the development server:
+*A beautifully crafted personal portfolio website*
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+[![Next.js](https://img.shields.io/badge/Next.js-15.5.5-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.1.0-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
+
+</div>
+
+---
+
+## 💫 About This Project
+
+Welcome to my personal corner of the internet! This website is a reflection of my journey, showcasing my projects, skills, and passion for web development. Built with modern technologies and designed with care, every pixel tells a story.
+
+## ✨ Features
+
+- 🎨 **Modern & Elegant Design** - Clean, professional interface with attention to detail
+- 📱 **Fully Responsive** - Seamless experience across all devices
+- ⚡ **Lightning Fast** - Powered by Next.js 15 with Turbopack for optimal performance
+- 🎯 **Component-Based Architecture** - Modular and maintainable codebase
+- 💅 **Styled with Tailwind CSS** - Utility-first styling for beautiful UI
+- 🔤 **TypeScript** - Type-safe development for better code quality
+
+## 🛠️ Tech Stack
+
+| Technology | Version | Purpose |
+|------------|---------|----------|
+| Next.js | 15.5.5 | React framework with server-side rendering |
+| React | 19.1.0 | UI library for building interactive interfaces |
+| TypeScript | 5.0+ | Type-safe JavaScript |
+| Tailwind CSS | 4.0 | Utility-first CSS framework |
+| ESLint | 9.0+ | Code quality and consistency |
+
+## 📁 Project Structure
+
+```
+Personal-Website-nurita/
+├── src/
+│   ├── app/              # Next.js app directory
+│   │   ├── layout.tsx    # Root layout component
+│   │   ├── page.tsx      # Home page
+│   │   └── globals.css   # Global styles
+│   └── components/       # Reusable components
+│       ├── Header.tsx    # Navigation header
+│       ├── Navigasi.tsx  # Navigation menu
+│       ├── About.tsx     # About section
+│       ├── Projects.tsx  # Projects showcase
+│       ├── Contact.tsx   # Contact information
+│       └── Footer.tsx    # Footer component
+├── public/              # Static assets
+└── package.json         # Project dependencies
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Make sure you have the following installed:
+- Node.js (v20 or higher)
+- npm, yarn, pnpm, or bun
 
-## Learn More
+### Installation
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd Personal-Website-nurita
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   # or
+   pnpm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Run the development server**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   # or
+   pnpm dev
+   ```
 
-## Deploy on Vercel
+4. **Open your browser**
+   
+   Navigate to [http://localhost:3000](http://localhost:3000) to see the magic happen! ✨
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Build for Production
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npm start
+```
+
+### Code Quality
+
+Run ESLint to check code quality:
+```bash
+npm run lint
+```
+
+## 🎨 Customization
+
+Feel free to customize the website to match your personal style:
+
+- **Colors & Theme**: Edit `tailwind.config.ts` to change the color palette
+- **Content**: Update components in `src/components/` to reflect your information
+- **Styling**: Modify `src/app/globals.css` for global style changes
+- **Pages**: Add new pages in `src/app/` directory
+
+## 📝 Available Scripts
+
+| Script | Description |
+|--------|-------------|
+| `npm run dev` | Start development server with Turbopack |
+| `npm run build` | Build for production |
+| `npm start` | Start production server |
+| `npm run lint` | Run ESLint for code quality |
+
+## 🌟 Highlights
+
+This project showcases:
+- Clean, semantic code structure
+- Modern React patterns and best practices
+- Responsive design principles
+- Performance optimization with Next.js
+- Type safety with TypeScript
+- Component reusability
+
+## 📄 License
+
+This project is licensed under the terms specified in the [LICENSE](LICENSE) file.
+
+## 💖 Acknowledgments
+
+Built with passion and dedication for the **Pemrograman Berbasis Framework** course.
+
+---
+
+<div align="center">
+
+*Crafted with 💝 by Nurita*
+
+**Made with Next.js, React, TypeScript, and lots of ☕**
+
+</div>
